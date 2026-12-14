@@ -1,5 +1,12 @@
 # Changelog
 
+## [0.2.1](https://github.com/nomios-opensource/yapyang/compare/v0.2.0...v0.2.1) (2026-12-14)
+
+
+### Bug Fixes
+
+* update dependencies ([#11](https://github.com/nomios-opensource/yapyang/issues/11)) ([3d73de1](https://github.com/nomios-opensource/yapyang/commit/3d73de1712cf5992487eb28ea4493f07f19a7190))
+
 ## [0.2.0](https://github.com/nomios-opensource/yapyang/compare/v0.1.0...v0.2.0) (2025-05-13)
 
 
